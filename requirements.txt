@@ -1,0 +1,11 @@
+# Versions pinned to match the environment the models were trained / exported in
+fastapi==0.165.1
+uvicorn==0.54.0
+pydantic==2.13.5
+scikit-learn==1.9.1
+numpy==2.5.3
+scipy==1.18.1
+joblib==1.6.0
+# BERT-small inference without PyTorch (8-bit ONNX model, see notebooks/10_bert_onnx_export.ipynb)
+onnxruntime==1.29.0
+tokenizers==0.23.3
